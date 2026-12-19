@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vivek Kumar Tiwari | Java Backend Engineer</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">Vivek<span>.dev</span></a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#awards">Awards</a></li>
+                <li><a href="#contact" class="nav-cta">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <header id="home" class="hero">
+        <div class="container hero-content">
+            <span class="badge">Available for Java Backend Opportunities</span>
+            <h1>Hi, I'm <span class="gradient-text">Vivek Kumar Tiwari</span></h1>
+            <p class="hero-subtitle">
+                Java Backend Engineer with <strong>3+ years of experience</strong> building scalable microservices,
+                RESTful APIs, and high-availability healthcare systems using <strong>Java 17, Spring Boot, Oracle, MongoDB, and AWS</strong>.
+            </p>
+            <div class="hero-actions">
+                <a href="#projects" class="btn btn-primary">View My Projects</a>
+                <a href="https://github.com/vivek140398" target="_blank" class="btn btn-secondary">GitHub Profile</a>
+                <a href="https://www.linkedin.com/in/tiwarivivek1403/" target="_blank" class="btn btn-outline">LinkedIn</a>
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <h3>3+</h3>
+                    <p>Years Experience</p>
+                </div>
+                <div class="stat-card">
+                    <h3>13+</h3>
+                    <p>Downstream API Consumers</p>
+                </div>
+                <div class="stat-card">
+                    <h3>30+</h3>
+                    <p>Engineers Using My AI Tool</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-card">
+                <p>
+                    I am an Associate Software Engineer at <strong>Carelon Global Solutions</strong> specializing in
+                    enterprise Java backend development. I design and maintain scalable microservices and RESTful APIs
+                    serving healthcare benefits workflows across 13+ downstream consumer applications.
+                </p>
+                <p>
+                    I care deeply about clean architecture, database query performance, cloud security (HashiCorp Vault on AWS EKS),
+                    and reliable CI/CD releases monitored with Datadog. I also leverage modern AI-assisted development tools
+                    like GitHub Copilot, Windsurf, and ChatGPT to ship faster while keeping code quality high through thorough review and testing.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section id="skills" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <h3>Programming &amp; Frameworks</h3>
+                    <div class="tags">
+                        <span>Java 17</span>
+                        <span>Spring Boot</span>
+                        <span>Spring MVC</span>
+                        <span>Microservices</span>
+                        <span>RESTful APIs</span>
+                        <span>Hibernate</span>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <h3>Databases &amp; Cloud</h3>
+                    <div class="tags">
+                        <span>SQL</span>
+                        <span>Oracle</span>
+                        <span>MongoDB</span>
+                        <span>AWS EC2</span>
+                        <span>AWS S3</span>
+                        <span>AWS IAM</span>
+                        <span>AWS EKS</span>
+                        <span>HashiCorp Vault</span>
+                        <span>CI/CD</span>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <h3>Observability &amp; DevOps</h3>
+                    <div class="tags">
+                        <span>Datadog</span>
+                        <span>Splunk</span>
+                        <span>Git</span>
+                        <span>Maven</span>
+                        <span>Postman</span>
+                        <span>Jira</span>
+                        <span>Devin Cloud</span>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <h3>AI-Assisted Development</h3>
+                    <div class="tags">
+                        <span>GitHub Copilot</span>
+                        <span>Windsurf</span>
+                        <span>ChatGPT</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EXPERIENCE SECTION -->
+    <section id="experience" class="section">
+        <div class="container">
+            <h2 class="section-title">Experience</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <div class="card-header">
+                            <div>
+                                <h3>Associate Software Engineer</h3>
+                                <p class="company">Carelon Global Solutions</p>
+                            </div>
+                            <span class="date-pill">Oct 2023 – Present</span>
+                        </div>
+                        <ul class="bullet-list">
+                            <li>Designed and built scalable RESTful APIs and enterprise microservices using Java 17, Spring Boot, and Spring MVC, powering high-volume backend workflows for 13+ downstream API consumers with high reliability.</li>
+                            <li>Remediated critical security vulnerabilities and optimized SQL and MongoDB queries, reducing response latency and improving overall backend performance across production workloads.</li>
+                            <li>Owned end-to-end application releases, managing CI/CD deployments on AWS, monitoring live service health with Datadog, and executing root-cause fixes to maintain high availability.</li>
+                        </ul>
+                        <div class="card-tags">
+                            <span>Java 17</span><span>Spring Boot</span><span>Oracle</span><span>MongoDB</span><span>AWS</span><span>Datadog</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <div class="card-header">
+                            <div>
+                                <h3>SDE Intern</h3>
+                                <p class="company">Paytm (One97 Communications Ltd.)</p>
+                            </div>
+                            <span class="date-pill">Jan 2023 – Jun 2023</span>
+                        </div>
+                        <ul class="bullet-list">
+                            <li>Assisted in developing and testing backend modules for the UMP/BINARY project using Java and Postman, resolving bugs and validating core application workflows.</li>
+                            <li>Wrote SQL queries, performed unit testing, and collaborated with senior engineers using Git in agile sprints to support timely code releases.</li>
+                        </ul>
+                        <div class="card-tags">
+                            <span>Java</span><span>SQL</span><span>Git</span><span>Postman</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+
+                <div class="project-card">
+                    <div class="project-top">
+                        <span class="project-badge">Enterprise Project</span>
+                        <span class="project-date">Oct 2023 – Present</span>
+                    </div>
+                    <h3>Natural Language Search (NLS) API</h3>
+                    <p class="project-org">Carelon Global Solutions</p>
+
+                    <div class="project-block">
+                        <h4>Description</h4>
+                        <p>Enterprise-scale healthcare benefits search platform enabling real-time eligibility validation, benefit lookups, NLP-driven search terms, and CPT code search across 13+ downstream consumer applications.</p>
+                    </div>
+
+                    <div class="project-block">
+                        <h4>Role</h4>
+                        <p>Associate Software Engineer / Java Backend Developer</p>
+                    </div>
+
+                    <div class="project-block">
+                        <h4>Responsibilities</h4>
+                        <ul class="bullet-list">
+                            <li>Designed and implemented end-to-end microservice integrations across Gateway, Routing Criteria, Lookup, Core Data Transform, and Data API services using Java 17, Spring Boot, Oracle, and MongoDB.</li>
+                            <li>Integrated HashiCorp Vault on AWS EKS to strengthen security for consumer-facing healthcare APIs, enabling secure credential management and automated configuration deployments via CI/CD pipelines.</li>
+                            <li>Owned production releases on AWS, driving deployment planning, environment validation, Datadog monitoring, root-cause analysis, and high-priority defect fixes.</li>
+                        </ul>
+                    </div>
+
+                    <div class="card-tags">
+                        <span>Java 17</span><span>Spring Boot</span><span>Oracle</span><span>MongoDB</span><span>AWS EKS</span><span>HashiCorp Vault</span>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-top">
+                        <span class="project-badge accent">Internal Platform</span>
+                        <span class="project-date">2024 – Present</span>
+                    </div>
+                    <h3>AI-Powered Sprint Management Platform</h3>
+                    <p class="project-org">Engineering Productivity Tool</p>
+
+                    <div class="project-block">
+                        <h4>Description</h4>
+                        <p>Internal engineering productivity platform adopted by 30+ engineers featuring natural-language Jira ticket management, real-time sprint health dashboards, automated reminder workflows, and AI-assisted code reviews.</p>
+                    </div>
+
+                    <div class="project-block">
+                        <h4>Role</h4>
+                        <p>Software Engineer / Backend Developer</p>
+                    </div>
+
+                    <div class="project-block">
+                        <h4>Responsibilities</h4>
+                        <ul class="bullet-list">
+                            <li>Developed and deployed automated workflows integrating natural-language Jira ticket updates and AI-assisted code reviews to streamline sprint tracking.</li>
+                            <li>Utilized GitHub Copilot, Windsurf, and ChatGPT to accelerate feature development, debugging, refactoring, and documentation while validating code through manual review and testing.</li>
+                        </ul>
+                    </div>
+
+                    <div class="card-tags">
+                        <span>AI Automation</span><span>Jira Integration</span><span>GitHub Copilot</span><span>Windsurf</span><span>ChatGPT</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- AWARDS & EDUCATION SECTION -->
+    <section id="awards" class="section">
+        <div class="container">
+            <h2 class="section-title">Awards, Certifications &amp; Education</h2>
+            <div class="two-col-grid">
+                <div class="info-card">
+                    <h3>Awards &amp; Certifications</h3>
+                    <ul class="bullet-list">
+                        <li><strong>Java Programming – Coding Ninja (2023):</strong> Completed core Java, OOP concepts, data structures, and algorithms.</li>
+                        <li><strong>IEEE Research Publication (2023):</strong> Published <em>Image Processing Based Intelligent Mini Robotic Face Recognition System</em> at IEEE Conference 2023.</li>
+                        <li><strong>Best Final Year Project – G.L. Bajaj (2023):</strong> Awarded for <em>Image Processing Based Intelligent Mini Robotic Face Recognition System</em>.</li>
+                    </ul>
+                </div>
+
+                <div class="info-card">
+                    <h3>Education</h3>
+                    <div class="edu-block">
+                        <h4>B.Tech in Computer Science</h4>
+                        <p class="edu-school">G.L. Bajaj Institute of Technology and Management, Greater Noida, U.P.</p>
+                        <div class="edu-meta">
+                            <span class="date-pill">2023</span>
+                            <span class="cgpa">CGPA: 7.8 / 10</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT / FOOTER -->
+    <footer id="contact" class="footer">
+        <div class="container footer-content">
+            <h2>Let's Connect</h2>
+            <p>Open to Java Backend Engineer roles, microservices architecture discussions, and interesting engineering projects.</p>
+            <div class="contact-links">
+                <a href="mailto:tiwarivivek140398@gmail.com" class="btn btn-primary">Email Me</a>
+                <a href="tel:+919140729076" class="btn btn-secondary">+91-9140729076</a>
+                <a href="https://www.linkedin.com/in/tiwarivivek1403/" target="_blank" class="btn btn-outline">LinkedIn</a>
+                <a href="https://github.com/vivek140398" target="_blank" class="btn btn-outline">GitHub</a>
+            </div>
+            <p class="copyright">&copy; 2026 Vivek Kumar Tiwari &middot; Built with Java 17 &amp; Spring Boot</p>
+        </div>
+    </footer>
+
+</body>
+</html>
